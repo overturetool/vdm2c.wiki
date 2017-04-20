@@ -186,3 +186,17 @@ ulimit -c unlimited
 ```
 
 On Linux the core is dumped in the application folder, while OSX uses `/cores/`
+
+
+### Build vdm2c as standalone app
+
+```bash
+cd <root-of-vdm2c-repository>/core/vdm2c/
+mvn install -DskipTests assembly:single
+```
+
+The standalone vdm2c application is located into `<root-of-vdm2c-repository>/core/vdm2c/target` named as `vdm2c-<version>-SNAPSHOT-jar-with-dependencies.jar`. To execute the CG run the following command:
+
+```bash
+java -jar vdm2c-<version>-SNAPSHOT-jar-with-dependencies.jar input_file.vdmrt -dest out_dir/
+```
