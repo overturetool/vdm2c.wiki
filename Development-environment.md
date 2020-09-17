@@ -55,7 +55,7 @@ The generated code is tested using googletest, which is available via a git subm
 ```bash
 cmake -DCMAKE_BUILD_TYPE=Debug .
 ```
-
+3. To build it: `make`
 ## Development
 
 The translation is developed in two parts:
