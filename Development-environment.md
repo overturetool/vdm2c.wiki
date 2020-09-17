@@ -47,7 +47,7 @@ sudo apt-get install cmake make gcc g++
 The generated code is tested using googletest, which is available via a git submodule. This submodule must be initialised after a successful checkout:
 
 1. `git submodule update --init`
-2. Enter the folder _TBD_
+2. Enter the directory `c`
 2. Either:
  * for release `cmake .`
  * for debug 
